@@ -1,5 +1,7 @@
 # PayGate USDT v2.9.0 — Non-Custodial 7-Chain Crypto Payment Gateway (USDT, USDC, ETH, BNB, POL, SOL, BTC), GitHub Action, x402 v2 & MCP Server
 
+**Need this integrated into your product?** [5-day stablecoin checkout integration sprint — $1,000, async, no calls ($500 kickoff)](https://chainguard-studio-production.up.railway.app/checkout-sprint).
+
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-PayGate%20x402%20%26%20Checkout%20Gate-10b981.svg)](https://github.com/marketplace/actions/paygate-x402-crypto-checkout-gate)
 [![CI](https://github.com/EzequielLech/paygate-usdt/actions/workflows/ci.yml/badge.svg)](https://github.com/EzequielLech/paygate-usdt/actions/workflows/ci.yml)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.EzequielLech%2Fpaygate--usdt-2563eb.svg)](https://registry.modelcontextprotocol.io/v0/servers?search=EzequielLech)
